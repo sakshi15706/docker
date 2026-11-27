@@ -1,11 +1,8 @@
 # PBL Report — Containerizing a Todo API and Automating Test → Build → Push
 
 **Course:** Backend Development — Unit 4
-**Name / SAP ID:** `<your name>` / `<your SAP ID>`
-**Repository:** `<link to your GitHub repo>`
-**Docker Hub image:** `<link to https://hub.docker.com/r/<user>/todo-api>`
 
----
+Student: Sakshi Jaiswal | Sap Id: 590015706
 
 ## 1. Objective
 
